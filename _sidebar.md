@@ -5,10 +5,12 @@
   * [《山河长卷·薪火永行》纪念长征主题文艺晚会](docs/shanhechangjuan.md)
 
 * **🎬 纪录片与人文纪实策划案**
+  * [《大地回响》生态文明人文纪实系列短片（含微短剧）](docs/dadihuixiang.md)
   * [《禾下风起》乡村振兴系列人文纪录片](docs/hexiafengqi.md)
-  * [《蔚蓝疆歌》海洋人文纪实系列短片](docs/weilan.md)
+  * [《蔚蓝疆歌》海洋人文纪实系列短片（含微短剧与分镜）](docs/weilan.md)
 
 * **📺 综合视听节目策划案**
+  * [《心泊山河》情绪+文旅沉浸治愈真人秀（含微短剧与AIGC）](docs/xinboshanhe.md)
   * [《后会友期》友情治愈真人秀](docs/houhuiyouqi.md)
   * [《守艺》文化类综艺真人秀](docs/shouyi.md)
 
